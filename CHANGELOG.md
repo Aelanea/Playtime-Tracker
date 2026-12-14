@@ -1,3 +1,12 @@
+## [1.3] - 2026-12-14
+
+### Fixed
+- Fixed some minimal performance issues with worlds with 20+ players
+- Updated The Interface
+
+### Known Issues
+- None
+
 ## [1.3] - 2026-09-21
 
 ### Fixed
