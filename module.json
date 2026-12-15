@@ -1,18 +1,18 @@
 {
-  "id": "playtime-tracker",
-  "title": "Playtime Tracker",
-  "description": "Tracks total connected time for each player and GM.",
+  "id": "aplopean-playtime-tracker",
+  "title": "Aplopean Playtime Tracker",
+  "description": "A premium fantasy chronicle that tracks the total connected time of every player and GM.",
   "license": "MIT",
-  "version": "1.2",
+  "version": "1.3",
   "url": "https://github.com/Aelanea/Playtime-Tracker/tree/main",
   "readme": "https://github.com/Aelanea/Playtime-Tracker/blob/main/README.md",
-  "manifest": "https://github.com/Aelanea/Playtime-Tracker/releases/download/1.2/module.json",
-  "download": "https://github.com/Aelanea/Playtime-Tracker/releases/download/1.2/module.zip",
+  "manifest": "https://github.com/Aelanea/Playtime-Tracker/releases/download/2.0/module.json",
+  "download": "https://github.com/Aelanea/Playtime-Tracker/releases/download/2.0/module.zip",
   "changelog": "https://github.com/Aelanea/Playtime-Tracker/blob/main/CHANGELOG.md",
   "compatibility": {
     "minimum": "14",
-    "verified": "14.367",
-    "maximum": "14.367"
+    "verified": "14",
+    "maximum": "14"
   },
   "authors": [
     {
